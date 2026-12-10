@@ -7,10 +7,9 @@
   Antes de adicionar uma, pergunte: "em qual repositório eu provo isso?"
 -->
 
-### Hi, I'm Bruno 👋
+### Hi, I'm Bruno 
  
-Software Engineering student building a career in **Machine Learning Engineering**.
-Currently working on [**ChurnLens**](https://github.com/brunocorreia-dev/churnlens), customer churn prediction with Python, scikit-learn and FastAPI.
+
  
 
 <!--
